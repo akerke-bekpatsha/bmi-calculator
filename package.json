@@ -1,0 +1,16 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.0.0",
+  "description": "BMI calculator web service built with Node.js and Express (Assignment 1)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "Akerke",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
